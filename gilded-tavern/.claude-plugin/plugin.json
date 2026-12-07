@@ -1,0 +1,10 @@
+{
+  "name": "gilded-tavern",
+  "version": "0.11.0",
+  "description": "A candle-lit dark-fantasy look: ember-glow backdrop, gold-trimmed panels, serif text, hearth ambience, a d20 above choice questions that you can hear rolling, a character sheet with a hero per class (Wizard, Rogue, Fighter, ...) whose stats grow from your choices and who earns XP for each pull request Claude opens and more when it is merged, with health and mana that follow your weekly and 5-hour limits, the hero's icon in front of the chat's name, portraits beside the chat, and tool calls shown as spells. /tavern (/tavern dice auto lets the dice answer for you, /tavern dice off silences them), /sheet (/sheet class <class> picks this chat's hero), /avatar.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "vmidyllic"
+  }
+}

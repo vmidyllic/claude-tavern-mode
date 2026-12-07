@@ -1,0 +1,13 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "vmidyllic"
+  },
+  "plugins": [
+    {
+      "name": "gilded-tavern",
+      "source": "./gilded-tavern",
+      "description": "A candle-lit dark-fantasy look for Claude Code: ember backdrop, gold-trimmed panels, serif text, a d20 for Claude's questions, a character sheet with a hero per class, XP for pull requests, health and mana from your usage limits, portraits and spell-style tool rows."
+    }
+  ]
+}
